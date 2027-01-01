@@ -1,0 +1,31 @@
+Ciphertext Length,Attack,Success Indicator (%)
+100,Caesar brute force,100
+100,Mono frequency analysis,0
+100,Vigenere key-length analysis,0
+100,Columnar brute force,0
+100,Hill known-plaintext,0
+200,Caesar brute force,0
+200,Mono frequency analysis,0
+200,Vigenere key-length analysis,100
+200,Columnar brute force,0
+200,Hill known-plaintext,0
+500,Caesar brute force,0
+500,Mono frequency analysis,0
+500,Vigenere key-length analysis,100
+500,Columnar brute force,0
+500,Hill known-plaintext,0
+1000,Caesar brute force,0
+1000,Mono frequency analysis,0
+1000,Vigenere key-length analysis,100
+1000,Columnar brute force,0
+1000,Hill known-plaintext,0
+2000,Caesar brute force,0
+2000,Mono frequency analysis,0
+2000,Vigenere key-length analysis,100
+2000,Columnar brute force,0
+2000,Hill known-plaintext,0
+5000,Caesar brute force,0
+5000,Mono frequency analysis,0
+5000,Vigenere key-length analysis,100
+5000,Columnar brute force,0
+5000,Hill known-plaintext,0
